@@ -1,6 +1,6 @@
-# Use the official lightweight Node.js 20 image.
+# Use the official lightweight Node.js 26 image.
 # https://hub.docker.com/_/node
-FROM node:22-slim
+FROM node:26-slim
 
 # Create and change to the app directory.
 WORKDIR /usr/src/app

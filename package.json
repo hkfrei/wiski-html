@@ -17,7 +17,7 @@
     "ejs": "^3.1.10",
     "express": "^5.3.0",
     "full-icu": "^1.6.0",
-    "helmet": "^8.3.1"
+    "helmet": "^9.0.0"
   },
   "devDependencies": {
     "prettier": "^3.10.3"

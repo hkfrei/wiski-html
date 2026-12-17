@@ -1,0 +1,13 @@
+{
+  "masterdata": ["/UR_Hydrometrie/stammdaten/stammdatenblatt.pdf"],
+  "yearbookValidated": ["/UR_Hydrometrie/jahrbuch/2024_validiert.pdf"],
+  "yearbookCurrent": ["/UR_Hydrometrie/jahrbuch/2026_provisorisch.pdf"],
+  "yearbookArchive": "/UR_Hydrometrie/jahrbuch/archiv",
+  "typ": "Quer",
+  "profil": "/UR_Hydrometrie/profil/querprofil.pdf",
+  "pictures": ["/UR_Hydrometrie/bilder/station.jpg"],
+  "graphs": ["/UR_Hydrometrie/bilder/diagramm.png"],
+  "catchment": "/UR_Hydrometrie/bilder/einzugsgebiet.png",
+  "map": "/UR_Hydrometrie/bilder/karte.png",
+  "orthophoto": "/UR_Hydrometrie/bilder/orthofoto.jpg"
+}

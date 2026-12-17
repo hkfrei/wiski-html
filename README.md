@@ -12,6 +12,10 @@ for instance a info window on a web map very easy.
 run the app:<br /> `$ npm start` <br />
 -> open localhost:8080 in Browser
 
+run the automated tests:<br /> `$ npm test` <br />
+They use recorded API responses (`test/fixtures`), so no connection to WISKI is needed. The rendered HTML is compared
+with `test/server.test.js.snapshot`. After an intended change to the HTML, run `$ npm run test:update` and review the diff.
+
 ### DEPLOY
 
 #### A Continuous Deployment to Google Cloud Run is implemented see https://github.com/hkfrei/cd-google-cloud-run.

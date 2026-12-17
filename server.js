@@ -108,8 +108,11 @@ app.use(function (err, req, res, next) {
   res.status(500).render("pages/error", { error: err.stack });
 });
 
-const port = process.env.PORT || 8080;
-app.listen(port);
-console.log(`${port} is the magic port`);
+// only listen when started directly, the tests import the app
+if (require.main === module) {
+  const port = process.env.PORT || 8080;
+  app.listen(port);
+  console.log(`${port} is the magic port`);
+}
 
 module.exports = { app };

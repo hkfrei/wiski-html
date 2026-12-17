@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "compression": "^1.8.2",
-    "ejs": "^3.1.10",
+    "ejs": "^7.0.2",
     "express": "^5.3.0",
     "full-icu": "^1.6.0",
     "helmet": "^9.0.0"

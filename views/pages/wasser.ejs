@@ -35,7 +35,7 @@
         >
           <%
           const messbeginn = station.station_diary_status.length > 0 ? 
-          `${new Date(station.station_diary_status.substring(0,10)).toLocaleDateString("de-CH")} | ${station.station_status}`
+          `${new Date(station.station_diary_status.substring(0,10)).toLocaleDateString("de-CH", {timeZone:"Europe/Zurich"})} | ${station.station_status}`
           : "Kein Messbeginn bekannt";
           %>
           <div class="card-body card-body-nospace">

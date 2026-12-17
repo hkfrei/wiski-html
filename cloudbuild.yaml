@@ -2,6 +2,13 @@ steps:
   # Build the container image
   - name: "gcr.io/cloud-builders/docker"
     args: ["build", "-t", "gcr.io/geourjs/wiski-html", "."]
+  # Run the tests inside the new image, a failure stops the push and the deploy
+  - name: "gcr.io/geourjs/wiski-html"
+    entrypoint: npm
+    args: ["test"]
+    dir: "/usr/src/app"
+    env:
+      - "NODE_ICU_DATA=node_modules/full-icu"
   # Push the container image to Container Registry
   - name: "gcr.io/cloud-builders/docker"
     args: ["push", "gcr.io/geourjs/wiski-html"]

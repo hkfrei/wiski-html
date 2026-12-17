@@ -120,3 +120,6 @@ yarn.lock
 
 # AI
 CLAUDE.md
+
+# dependency update protocols (local only)
+dependency-updates/
